@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-CA"><head><meta charset="utf-8">
 <title>Festive Frames Photo Booth</title>
-<meta name="description" content="Digital photo booth rental in Calgary, $499 for 3 hours with a host. Taking requests for events from May 2027.">
+<meta name="description" content="Digital photo booth rental in Calgary, $499 for 3 hours with a host. Taking requests for events from February 2027.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&family=Figtree:wght@400;600&display=swap">
 <style>
@@ -26,7 +26,7 @@ nav{position:relative;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:cente
 <header>
 <svg class="sky" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#ffd9bd"/><stop offset="1" stop-color="#ff9f7c"/></linearGradient></defs><rect width="1200" height="600" fill="url(#s)"/><path d="M0 0H1200V150Q900 40 600 46T0 190Z" fill="#ffe9da"/><circle cx="905" cy="440" r="74" fill="#fff1df"/><path d="M0 470l110-58 70 34 120-92 90 70 90-40 130 86 120-60 110 44 120-84 110 70 130-50V600H0Z" fill="#d97f70"/><path d="M0 556Q200 520 420 540T840 536T1200 544V600H0Z" fill="#8b5560"/><path d="M0 580Q300 552 640 572T1200 566V600H0Z" fill="#10424f"/></svg>
 <nav aria-label="Main"><b>Festive Frames Photo Booth</b><a href="#prices">Prices</a><a href="#how">How it works</a><a href="#questions">Questions</a></nav>
-<div class="hero"><div><h1>A photo booth at your Calgary party, $499 with a host</h1><p>We bring it, set it up and stay to run it. Guests tap the screen, pose, and get their photos by text, email or QR code.</p><p><a class="btn" href="#book">Check my date</a></p><p style="font-size:16px">We’re new, and we’re booking May 2027 onward.</p></div>
+<div class="hero"><div><h1>A photo booth at your Calgary party, $499 with a host</h1><p>We bring it, set it up and stay to run it. Guests tap the screen, pose, and get their photos by text, email or QR code.</p><p><a class="btn" href="#book">Check my date</a></p><p style="font-size:16px">We’re new, and we’re booking February 2027 onward.</p></div>
 <svg class="booth" viewBox="0 0 420 480" role="img" aria-label="Illustration of a tablet photo booth with a round light, on a stand"><ellipse cx="215" cy="462" rx="130" ry="14" fill="#0b2f39" opacity=".5"/><path d="M60 460V70M360 460V70M52 72H368" stroke="#10303a" stroke-width="7" stroke-linecap="round"/><path d="M66 76H354V430Q330 444 306 430T258 430T210 430T162 430T114 430T66 430Z" fill="#c8321c"/><path d="M114 76V430M162 76V430M210 76V430M258 76V430M306 76V430" stroke="#9f2413" stroke-width="5"/><rect x="198" y="240" width="26" height="206" fill="#f4f7f7"/><rect x="212" y="240" width="12" height="206" fill="#c9d6d8"/><path d="M140 458q4-20 24-20h94q20 0 24 20z" fill="#f4f7f7"/><path d="M211 438h47q20 0 24 20h-71z" fill="#c9d6d8"/><circle cx="211" cy="172" r="106" fill="#fff"/><circle cx="211" cy="172" r="106" fill="none" stroke="#ffe3b8" stroke-width="13"/><rect x="157" y="98" width="108" height="148" rx="11" fill="#10303a"/><rect x="164" y="107" width="94" height="130" rx="4" fill="#ffc6a6"/><path d="M164 237v-24q22-32 46-10 22-22 48 8v26z" fill="#10424f"/><circle cx="191" cy="178" r="17" fill="#8a4f3d"/><circle cx="231" cy="174" r="18" fill="#e9b28f"/><path d="M213 171q17-30 36 0-18-10-36 0z" fill="#3a2320"/><path d="M174 175q17-29 34 0-17-11-34 0z" fill="#1d1414"/><path d="M185 184q6 6 12 0M224 181q7 6 14 0" stroke="#10303a" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></div>
 </header>
 <main>
@@ -48,9 +48,9 @@ aside{background:#ffc6a6;color:#10303a;padding:22px;border-radius:12px;position:
 @media(max-width:760px){#book .in{grid-template-columns:minmax(0,1fr)}aside{position:static}}@media(max-width:430px){form,fieldset{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="book"><div class="in"><div><h2>Ask for your date</h2><p>This is a request. Nothing is booked or charged until we confirm.</p>
-<form id="f" name="booking" method="POST" data-netlify="true" netlify-honeypot="company-site"><input type="hidden" name="form-name" value="booking"><input type="hidden" name="estimate" id="estimate"><p class="hp"><label>Leave this empty <input name="company-site" id="company-site" tabindex="-1" autocomplete="off"></label></p>
+<form id="f" name="booking"><input type="hidden" name="form-name" value="booking"><input type="hidden" name="estimate" id="estimate"><p class="hp"><label>Leave this empty <input name="company-site" id="company-site" tabindex="-1" autocomplete="off"></label></p>
 <label class="w"><span>How long?</span><select name="hours" id="hours"><option value="3">3 hours</option><option value="4">4 hours</option><option value="5">5 hours</option><option value="6">6 hours</option></select></label>
-<label><span>Event date</span><input type="date" name="date" id="date" min="2027-05-01" required></label>
+<label><span>Event date</span><input type="date" name="date" id="date" min="2027-02-01" required></label>
 <label><span>Start time</span><input type="time" name="start" id="start" required></label>
 <label><span>Where is it?</span><select name="area" id="area" required><option value="">Choose an area</option><option>Calgary</option><option>Airdrie</option><option>Chestermere</option><option>Cochrane</option><option>Okotoks</option><option>Somewhere else</option></select></label>
 <label><span>Kind of event</span><select name="event" id="event" required><option value="">Choose one</option><option>Birthday</option><option>Wedding or shower</option><option>Graduation</option><option>Work party</option><option>School or community event</option><option>Cultural celebration</option><option>Something else</option></select></label>
@@ -61,7 +61,7 @@ aside{background:#ffc6a6;color:#10303a;padding:22px;border-radius:12px;position:
 <label><span>Phone (optional)</span><input type="tel" name="phone" id="phone" autocomplete="tel"></label>
 <label class="w"><span>Anything we should know? (optional)</span><textarea name="notes" id="notes" rows="3"></textarea></label>
 <label class="w ck"><input type="checkbox" name="consent" id="consent" value="yes" required><span>Use these details to reply to my request and arrange the booking.</span></label>
-<div class="w"><button class="btn" id="go">Send my request</button></div><p class="w" id="msg" role="status"></p></form></div>
+<div class="w"><button class="btn" id="go">Email my request</button></div><p class="w" id="msg" role="status"></p></form></div>
 <aside aria-live="polite"><h3>Your estimate</h3><p id="tot">$499</p><ul id="rows"></ul><p id="note" style="margin-bottom:0"></p></aside></div></section>
 <style>.qa h3{margin-bottom:4px}.qa div{padding:12px 0}</style>
 <section class="band" id="questions"><div class="in"><h2>Good to know</h2><div class="two qa">
@@ -87,12 +87,25 @@ function draw(){const e=estimate(+$('hours').value,$('area').value),other=$('are
   $('tot').textContent='$'+e.total;$('rows').replaceChildren(...e.rows.map(r=>{const l=document.createElement('li'),a=document.createElement('span'),b=document.createElement('strong');a.textContent=r[0];b.textContent='$'+r[1];l.append(a,b);return l}));
   $('note').textContent=(other?'Travel will be quoted. ':'')+'GST is extra where it applies.';$('estimate').value='$'+e.total+(other?' plus travel':'')}
 f.addEventListener('input',draw);f.addEventListener('change',draw);draw();
-f.addEventListener('submit',async ev=>{ev.preventDefault();
-  if(PREVIEW){$('msg').textContent='The form works, but this is a preview, so nothing was sent.';return}
-  $('go').disabled=true;$('msg').textContent='Sending…';
-  try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});if(!r.ok)throw 0;
-    f.reset();draw();$('msg').textContent='Request sent. We’ll reply within one business day. Your date isn’t held until we confirm.'}
-  catch{$('msg').textContent='That didn’t send, and your answers are still here. Please try again.'+(CONTACT?' Or reach us: '+CONTACT:'')}
-  $('go').disabled=false})
+f.addEventListener('submit',ev=>{ev.preventDefault();
+  if($('company-site').value)return;
+  const d=new FormData(f),lines=[
+    'Festive Frames booking request','',
+    'Name: '+(d.get('name')||''),
+    'Email: '+(d.get('email')||''),
+    'Phone: '+(d.get('phone')||''),
+    'Event date: '+(d.get('date')||''),
+    'Start time: '+(d.get('start')||''),
+    'Hours: '+(d.get('hours')||''),
+    'Area: '+(d.get('area')||''),
+    'Event type: '+(d.get('event')||''),
+    'Venue or neighbourhood: '+(d.get('venue')||''),
+    'Guests: '+(d.get('guests')||''),
+    'Estimate shown: '+(d.get('estimate')||''),
+    'Notes: '+(d.get('notes')||'')];
+  const subject='Festive Frames booking request '+(d.get('date')||'');
+  $('msg').textContent='Your email app should open with your request filled in. Please press send there to finish. If it does not open, call or text 403-929-7665, or email nhaimoun@gmail.com.';
+  window.location.href='mailto:nhaimoun@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+})
 }</script>
 </body></html>
